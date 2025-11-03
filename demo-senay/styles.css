@@ -4,4 +4,17 @@
 
 body {
     margin: 0;
+    background-color: black;
+    color: white;
+    font-size: 16px;
+    text-align: center;
+}
+
+ul {
+    list-style: none;
+    color: gold;
+}
+
+h1 {
+    font-size: 56px;
 }
